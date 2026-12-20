@@ -1,0 +1,8 @@
+label,ulangan,threads,muat_detik,token,token_per_detik,pgfault,pgmajfault,context_switch,memori_mb
+dasar,1,otomatis,0.01,80,5.9,2256,0,1182,1370
+dasar,2,otomatis,0.01,80,8.6,2237,0,1145,1371
+dasar,3,otomatis,0.0,80,7.7,1895,0,1019,1371
+muat-hangat,1,otomatis,16.31,80,3.3,131027,0,4222,1368
+muat-hangat,2,otomatis,3.67,80,4.0,131003,0,2237,1367
+muat-hangat,3,otomatis,4.83,80,3.1,130814,0,2383,1368
+muat-dingin,1,otomatis,12.62,80,9.6,131186,26,3527,1156
